@@ -6,7 +6,7 @@ mistakes**. Instead of answering every question from scratch, it keeps a growing
 labelled (e.g. *retrieval failure*, *reasoning failure*) and stored. On future questions,
 similar past mistakes are pulled back in and used to warn the model away from repeating them.
 
-Built during my NLP research internship at **NIT Trichy** (May to June 2026).
+Built during my NLP research internship at **NIT Trichy** (18 May to 2 July 2026).
 
 > **Status:** the paper describing the method is under review. This repository currently
 > publishes only the **experimental results and analysis**. The full implementation
